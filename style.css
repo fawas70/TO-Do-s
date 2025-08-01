@@ -1,0 +1,112 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+      height: 100vh;
+      background-image: url(./images/Login-Screen-Background.jpg);
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-size: cover;
+    }
+    .login-container {
+     background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  box-shadow: 0 0 10px  rgba(0,0,0,0.2);
+  padding: 30px;
+  background-color: transparent;
+  width: 340px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.18);
+  text-align: center;
+    }
+    .login-container .login-title{
+        color: #fff;
+        margin-bottom: 20px;
+    }
+    .login-container .login-input{
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 5px;
+    }
+    .login-container .login-btn{
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        background: #007bff;
+        color: #fff;
+        cursor: pointer;
+    }
+    .login-title {
+      font-size: 1.7rem;
+      font-weight: 900;
+      margin-bottom: 1.5rem;
+      letter-spacing: 2px;
+      color: #193759;
+    }
+    .login-input {
+      width: 100%;
+      padding: 0.75rem 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .login-input:focus {
+      border-color: #ff6600;
+    }
+    
+    .input-container {
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.input-container .icon {
+  position: absolute;
+  left: 250px;
+  top: 45%;
+  transform: translateY(-50%);
+  color: #bfbfbf;
+  font-size: 1.1rem;
+  z-index: 10;
+}
+.login-input {
+  width: 100%;
+  padding: 0.75rem 0.8rem 0.75rem 2.7rem; /* left padding for icon */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.login-input:focus {
+  border-color: #ff6600;
+}
+    .login-btn {
+      width: 50%;
+      padding: 0.80rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1.1rem;
+      background: #3700ff;
+      color: white;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .login-btn:hover {
+      background: #062085;
+    }
